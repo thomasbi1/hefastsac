@@ -1,0 +1,57 @@
+suite,env,normalizer,reference
+playground_dmc,AcrobotSwingup,1000,dm_control return bound
+playground_dmc,AcrobotSwingupSparse,1000,dm_control return bound
+playground_dmc,BallInCup,1000,dm_control return bound
+playground_dmc,CartpoleBalance,1000,dm_control return bound
+playground_dmc,CartpoleBalanceSparse,1000,dm_control return bound
+playground_dmc,CartpoleSwingup,1000,dm_control return bound
+playground_dmc,CartpoleSwingupSparse,1000,dm_control return bound
+playground_dmc,CheetahRun,1000,dm_control return bound
+playground_dmc,FingerSpin,1000,dm_control return bound
+playground_dmc,FingerTurnEasy,1000,dm_control return bound
+playground_dmc,FingerTurnHard,1000,dm_control return bound
+playground_dmc,FishSwim,1000,dm_control return bound
+playground_dmc,HopperHop,1000,dm_control return bound
+playground_dmc,HopperStand,1000,dm_control return bound
+playground_dmc,HumanoidRun,1000,dm_control return bound
+playground_dmc,HumanoidStand,1000,dm_control return bound
+playground_dmc,HumanoidWalk,1000,dm_control return bound
+playground_dmc,PendulumSwingup,1000,dm_control return bound
+playground_dmc,PointMass,1000,dm_control return bound
+playground_dmc,ReacherEasy,1000,dm_control return bound
+playground_dmc,ReacherHard,1000,dm_control return bound
+playground_dmc,SwimmerSwimmer6,1000,dm_control return bound
+playground_dmc,WalkerRun,1000,dm_control return bound
+playground_dmc,WalkerStand,1000,dm_control return bound
+playground_dmc,WalkerWalk,1000,dm_control return bound
+playground_locomotion,G1JoystickFlatTerrain,40,FlashSAC reference return
+playground_locomotion,G1JoystickRoughTerrain,40,FlashSAC reference return
+playground_locomotion,T1JoystickFlatTerrain,40,FlashSAC reference return
+playground_locomotion,T1JoystickRoughTerrain,40,FlashSAC reference return
+isaaclab,Isaac-Lift-Cube-Franka-v0,160,FlashSAC reference return
+isaaclab,Isaac-Open-Drawer-Franka-v0,100,FlashSAC reference return
+isaaclab,Isaac-Repose-Cube-Allegro-Direct-v0,6000,FlashSAC reference return
+isaaclab,Isaac-Repose-Cube-Shadow-Direct-v0,10000,FlashSAC reference return
+isaaclab,Isaac-Velocity-Flat-Anymal-C-v0,30,FlashSAC reference return
+isaaclab,Isaac-Velocity-Flat-Anymal-D-v0,30,FlashSAC reference return
+isaaclab,Isaac-Velocity-Flat-G1-v0,40,FlashSAC reference return
+isaaclab,Isaac-Velocity-Flat-H1-v0,40,FlashSAC reference return
+isaaclab,Isaac-Velocity-Rough-Anymal-C-v0,30,FlashSAC reference return
+isaaclab,Isaac-Velocity-Rough-Anymal-D-v0,30,FlashSAC reference return
+isaaclab,Isaac-Velocity-Rough-G1-v0,40,FlashSAC reference return
+isaaclab,Isaac-Velocity-Rough-H1-v0,40,FlashSAC reference return
+humanoid_bench,h1hand-balance_hard-v0,800,HumanoidBench success threshold
+humanoid_bench,h1hand-basketball-v0,1200,HumanoidBench success threshold
+humanoid_bench,h1hand-bookshelf_simple-v0,2000,HumanoidBench success threshold
+humanoid_bench,h1hand-hurdle-v0,700,HumanoidBench success threshold
+humanoid_bench,h1hand-push-v0,700,HumanoidBench success threshold
+humanoid_bench,h1hand-room-v0,400,HumanoidBench success threshold
+humanoid_bench,h1hand-run-v0,700,HumanoidBench success threshold
+humanoid_bench,h1hand-sit_hard-v0,750,HumanoidBench success threshold
+humanoid_bench,h1hand-stair-v0,700,HumanoidBench success threshold
+humanoid_bench,h1hand-walk-v0,700,HumanoidBench success threshold
+humanoid_bench,h1hand-window-v0,650,HumanoidBench success threshold
+maniskill,LiftPegUpright-v1,1,success rate
+maniskill,PegInsertionSide-v1,1,success rate
+maniskill,PickSingleYCB-v1,1,success rate
+maniskill,PullCube-v1,1,success rate

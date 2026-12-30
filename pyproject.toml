@@ -1,0 +1,41 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "hefastsac"
+version = "0.1.0"
+description = "HE-FastSAC: Heterogeneous Training Objectives for Massively Parallel Off-Policy Reinforcement Learning"
+readme = "README.md"
+requires-python = ">=3.10"
+license = "Apache-2.0"
+license-files = ["LICENSE", "NOTICE", "THIRD_PARTY_LICENSES"]
+authors = [{ name = "Thomas Bi" }]
+dependencies = ["holosoma"]
+keywords = ["reinforcement learning", "off-policy", "soft actor-critic", "robotics", "holosoma"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Intended Audience :: Science/Research",
+    "Topic :: Scientific/Engineering :: Artificial Intelligence",
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+include = ["hefastsac*"]
+
+[tool.setuptools.package-data]
+hefastsac = ["py.typed"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+python_files = ["test_*.py"]
+
+[project.entry-points."holosoma.config.algo"]
+he-fast-sac = "hefastsac.config_values.algo:he_fast_sac"
+fast-sac-opt = "hefastsac.config_values.algo:fast_sac_opt"
+
+[project.entry-points."holosoma.config.experiment"]
+g1-29dof-he-fast-sac = "hefastsac.config_values.experiment:g1_29dof_he_fast_sac"
+g1-29dof-wbt-he-fast-sac = "hefastsac.config_values.experiment:g1_29dof_wbt_he_fast_sac"

@@ -1,0 +1,6 @@
+# Exported as PIP_CONSTRAINT by every scripts/setup_*.sh, so it also governs upstream holosoma's installers.
+
+# Every env runs torch 2.7 (cu128), installed first; no later install may move it.
+torch>=2.7,<2.8
+# holosoma leaves tensordict unpinned; this is the version the paper's runs used.
+tensordict==0.13.0
