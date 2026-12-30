@@ -155,7 +155,7 @@ python -m holosoma.train_agent exp:g1-29dof-he-fast-sac logger:wandb       # vel
 python -m holosoma.train_agent exp:g1-29dof-wbt-he-fast-sac logger:wandb   # whole-body motion tracking
 ```
 
-Whole-body tracking follows holosoma's default motion clip. Our released policies come from these runs, the second on
+Whole-body tracking follows holosoma's default motion clip. We trained our own policies with these commands, the second on
 LAFAN1's `dance1_subject2` retargeted to the G1 with holosoma's retargeting (see its
 `demo_scripts/demo_lafan_wb_tracking.sh`):
 
