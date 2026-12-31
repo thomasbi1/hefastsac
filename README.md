@@ -1,6 +1,6 @@
 # HE-FastSAC
 
-[**Project page**](https://thomasbi.me/hefastsac/) · [**Paper**](https://thomasbi.me/hefastsac/hefastsac.pdf) · ICLR 2027
+[**Project page**](https://thomasbi.me/hefastsac/) · [**arXiv**](https://arxiv.org/abs/2612.48879) · ICLR 2027
 
 <img src="docs/tasks.webp" alt="A grid of 24 simulated robots at their tasks: humanoids, quadrupeds, arms, hands and classic control">
 
